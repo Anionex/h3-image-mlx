@@ -16,6 +16,8 @@
 
 在 Apple Silicon Mac 上用 MiniMax H3 Image 生图、编辑图片。优化本地推理速度，以约 7 GB 的推理进程峰值内存生成 4K 图像；提供命令行和 Python API，开箱即用。
 
+**桌面客户端。** 生图 App 使用 H3 Image MLX，在 Apple Silicon Mac 上本地生图和编辑图片。[前往 Release 下载生图 App](https://github.com/Anionex/h3-image-mlx/releases/tag/shengtu-v0.5.3-build48)
+
 ## 最近更新
 
 | 版本 | 适用芯片与模式 | 主要改进 | 实测芯片与整图耗时中位数 |

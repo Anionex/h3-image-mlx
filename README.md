@@ -21,6 +21,8 @@
 
 Generate and edit images on an Apple Silicon Mac with MiniMax H3 Image. Optimized for fast inference, with 4K generation using around 7 GB of peak inference-process memory. Available through a CLI and Python API, ready to use out of the box.
 
+**Desktop app.** Shengtu (生图) uses H3 Image MLX to generate and edit images locally on Apple Silicon Macs. [Download Shengtu for macOS](https://github.com/Anionex/h3-image-mlx/releases/tag/shengtu-v0.5.3-build48)
+
 ## Recent updates
 
 | Release | Intended hardware and mode | What changed | Measured hardware and median time |
